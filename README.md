@@ -1,10 +1,3 @@
-> [!WARNING]
-> **This project is no longer actively maintained by me.**
->
-> ~~This repository is no longer under active development or management.~~
-
-
-
 <p align="center">
   <img width="200" height="200" alt="Assignly Logo" src="https://github.com/user-attachments/assets/24240133-4ae3-49c5-951c-91e247320900"/>
 </p>
