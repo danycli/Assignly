@@ -1,221 +1,158 @@
-<p align="center">
-  <img width="200" height="200" alt="Assignly Logo" src="https://github.com/user-attachments/assets/24240133-4ae3-49c5-951c-91e247320900"/>
-</p>
-
-<h1 align="center">Assignly — COMSATS Student Portal Client</h1>
-
-<h3 align="center">
-🏆 1st Prize Winner • Tech Fusion 2026
-</h3>
+<p align="center"><img src="docs/banner.svg" alt="Assignly: your COMSATS portal, in one place" width="100%"></p>
 
 <p align="center">
-A native Android client for COMSATS University Islamabad, Abbottabad Campus (CUIATD)<br/>
-to manage academic life, track attendance, view results, and submit assignments without ever opening a browser.
+  <img src="https://img.shields.io/badge/Version-2.6-5F52E8?style=for-the-badge" alt="Version 2.6">
+  <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0 or newer">
+  <img src="https://img.shields.io/badge/Kotlin-2-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Tech_Fusion_2026-1st_Prize-F6C343?style=for-the-badge" alt="1st prize at Tech Fusion 2026">
 </p>
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/🏆_Tech_Fusion-2026_Winner-F6C343?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🥇-1st_Prize-success?style=for-the-badge" />
-
+  A native Android app for students of COMSATS University Islamabad, Abbottabad Campus.<br>
+  Classes, attendance, marks, assignments, course files and fees, without opening the portal.
 </p>
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Platform-Android%208.0+-brightgreen?style=flat-square"/>
-<img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Min%20SDK-API%2026-orange?style=flat-square"/>
-<img src="https://img.shields.io/badge/Target%20SDK-API%2035-blue?style=flat-square"/>
-
+  <a href="#features">Features</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#build">Build</a> ·
+  <a href="#privacy">Privacy</a>
 </p>
 
 ---
 
-> ## 🏆 Award Recognition
->
-> **Assignly won 🥇 1st Prize at Tech Fusion 2026**, a university technology competition recognizing innovative software projects with real-world impact.
->
-> The project was selected for transforming the COMSATS Student Information System into a modern native Android experience focused on usability, performance, and productivity for students.
+## Features
 
-## Overview
+<table>
+<tr>
+<td width="68%" valign="top">
 
-Assignly is an all-in-one Android client for the [COMSATS Student Information System (SIS)](https://sis.cuiatd.edu.pk) portal. It transforms the clunky web experience into a native mobile app — complete with a central dashboard, attendance insights, result tracking, fee management, and a smart timetable.
-
-No more fighting with broken mobile web layouts, missed deadlines, or forgotten lecture rooms.
-
----
-
-## Key Features
-
-### Central Academic Dashboard
-
-The heart of the app. A unified hub that surfaces your entire academic status:
-
-- **Student Identity Card**: Shows your profile photo, registration number, program, and section.
-- **Smart Badge**: Automatically detects and highlights your **Scholarship Status**.
-- **Academic Snapshot**: At-a-glance view of your current **CGPA**, average **Attendance**, and total **Registered Credits**.
-- **Quick Shortcuts**: One-tap access to all portal modules (Timetable, Result, Fee, etc.).
-
----
-
-### Timetable & Class Tracker
-
-A live timetable that ensures you're never late for a lecture:
-
-- **Live "Now" Indicator**: Highlights the class currently in progress with a real-time progress bar.
-- **Next Class Widget**: Shows exactly what's coming up next and how long until it starts.
-- **Swipeable Days**: Smoothly navigate between Monday and Saturday.
-- **Offline Caching**: Your schedule is saved locally; check your room number even without internet.
-- **Smart Reminders**: Automated notifications before each class starts.
-
----
-
-### Attendance Tracker
-
-Stay on top of your presence:
-
-- **Aggregate Percentage**: See your total attendance average across all courses.
-- **Detailed Logs**: Drill down into any course to see a full history of presents, absences, and leaves.
-- **Attendance Insights**: Displays a sarcastic (but helpful) status message based on your attendance levels.
-
----
-
-### Assignments Management
-
-Manage your submissions with ease:
-
-- **Clean Search & Filters**: Quickly find assignments by subject or filter by **Due Today**, **Next 3 Days**, or **Next 7 Days**.
-- **Long-Press Actions**: Copy titles or jump directly to the course portal via a context menu.
-- **Instruction Downloads**: One-tap fetch for instruction files (handles redirects and PostBack triggers).
-- **Flexible Uploads**: Pick any file and upload with background support. Refresh is automatic.
-- **Submission History**: A dedicated screen for submitted and closed assignments with instructor feedback.
-
----
-
-### Academic Results & Marks
-
-Check your performance without the stress:
-
-- **Result History**: View your GPA/CGPA and course grades for every completed semester.
-- **Internal Marks**: Real-time view of Sessional 1, Sessional 2, Quizzes, and Assignments marks.
-- **Marks Notifications**: Get notified the moment a professor uploads a new sessional or quiz result.
-
----
-
-### Downloads Manager
-
-Keep all your course files organized locally:
-
-- **Centralized Storage**: Access all your downloaded PDFs, PPTs, and Word docs in one place.
-- **Offline Access**: View your files even without internet connectivity.
-- **File Actions**: Rename, share, or delete downloaded files directly from the app.
-- **Concurrent Downloads**: Safely download multiple files simultaneously with a resilient background queue.
-
----
-
-### Secure & Private
-
-- **Biometric App Lock**: Secure your academic data with Fingerprint/Face ID.
-- **Encrypted Storage**: Credentials are stored using **Android AES-256 encryption**.
-- **Password Management**: Change your portal password directly from the app with built-in rule validation.
-- **Session Sync**: Smart WebView session syncing for CAPTCHA handling and login persistence.
-
----
-
-## Tech Stack
-
-| Layer | Technology |
+| | |
 |---|---|
-| Language | Kotlin |
-| UI | Jetpack Compose + Material 3 |
-| Networking | OkHttp 4 |
-| HTML Parsing | Jsoup 1.18 |
-| Credential Storage | AndroidX Security Crypto (EncryptedSharedPreferences) |
-| Background Work | AndroidX WorkManager |
-| Biometrics | AndroidX Biometric |
-| Build System | Gradle (Kotlin DSL) |
-| Target SDK | Android 15 (API 35) |
+| 🏠 **Home** | Your next classes, attendance and results at a glance |
+| 📅 **Timetable** | Every day of the week, saved for offline use |
+| ✅ **Attendance** | Per course and overall, with each lecture and the courses that fall short |
+| 📝 **Assignments** | Sorted by status, with instructions to save and work to hand in |
+| 📊 **Marks and results** | Quizzes, assignments, sessionals and finals, plus your GPA and CGPA |
+| 📁 **Course files** | Folders per course; open, share or delete several files at once |
+| 💳 **Fees** | Challans and payment history |
+| 🔔 **Notifications** | One for each new mark, classes 5 minutes ahead, deadlines 24, 6 and 1 hour ahead |
+| 🔒 **App lock** | Fingerprint, face or PIN |
+| 🎨 **Themes** | System, light, dark, blue and orange, with a 3D look |
 
----
+</td>
+<td width="32%" align="center"><img src="docs/sign-in.png" alt="The sign-in page of Assignly" width="260"></td>
+</tr>
+</table>
 
-## Project Structure
+## Install
+
+1. Download the APK from the **Releases** page of this repository.
+2. Open it on a phone with Android 7.0 or newer and allow the installation.
+3. Sign in with your registration number and password.
+
+> [!NOTE]
+> Version 2.6 has a new app ID and a new signing key. It installs **next to** Assignly 2.5 instead of updating it.
+> Sign in to the new app, then uninstall the old one.
+
+## How it works
+
+Assignly reads two services of the university and joins them into one app:
+
+- **The app service (MobiAPI)** gives courses, attendance, marks, the timetable and results as JSON.
+- **The student portal** gives fees, course files and assignments. Its pages are read in the background with jsoup.
+  If the portal asks whether you are human, the app shows that question and only you can answer it.
+
+Whatever was read last is kept on the phone, so screens open at once and also work offline.
+
+```mermaid
+flowchart LR
+    subgraph University
+        API[MobiAPI]
+        SIS[Student portal]
+    end
+    subgraph Data
+        Client[ApiClient + ApiParser]
+        Portal[PortalReader + PortalPages]
+        Repo[(StudentRepository)]
+        Store[(Saved on the phone)]
+    end
+    subgraph UI
+        VM[ViewModels]
+        Screen[Screens]
+    end
+    API --> Client --> Repo
+    SIS --> Portal --> Repo
+    Repo <--> Store
+    Repo -- StateFlow --> VM -- state --> Screen
+    Screen -- actions --> VM --> Repo
+    Worker[SyncWorker] --> Repo
+    Worker --> News[Notifications]
+```
+
+**One source of truth.** `StudentRepository` holds the student's data as flows. Each screen has its own `ViewModel`
+that turns them into state, and the screen only draws that state. Rotation, theme changes and background sync all go
+through the same path.
 
 ```
-app/src/main/java/com/danycli/assignmentchecker/
-├── MainActivity.kt              # App entry, biometric lock & navigation
-├── MainViewModel.kt             # Shared state & portal communication bridge
-├── PortalRepository.kt          # Networking layer (Login, Scrapers, Uploads)
-├── PortalUseCases.kt            # Clean architecture business logic
-│
-├── AppSettingsStore.kt          # User preferences & theme settings
-├── CredentialsStore.kt          # Encrypted credential persistence
-├── AssignmentCacheStore.kt      # Offline caches for all portal data
-├── TimetableCacheStore.kt       # (Attendance, Marks, Grades, Profile, etc.)
-│
-├── AssignmentNotifications.kt   # System notifications & alerts
-├── BackgroundSyncWork.kt        # Periodic data refresh worker
-├── DownloadWork.kt              # Background file download worker
-├── UploadWork.kt                # Background submission worker
-│
-├── AppUpdateChecker.kt          # GitHub Releases version checker
-├── SecurityUtils.kt             # Crypto & Biometric helpers
-│
-└── ui/
-    ├── DashboardScreen.kt       # Central hub (inside AssignmentsScreen.kt)
-    ├── AssignmentsScreen.kt     # Pending assignments & filters
-    ├── HistoryScreen.kt         # Submitted assignment logs
-    ├── TimetableScreen.kt       # Live class schedule
-    ├── CourseDetailScreen.kt    # Course content & premium UI details
-    ├── DownloadsScreen.kt       # Downloaded files manager (Rename, Share, Delete)
-    ├── AttendanceScreen.kt      # Attendance logs & insights
-    ├── GradesScreen.kt          # Result history (GPA/CGPA)
-    ├── MarksScreen.kt           # Internal sessionals/quizzes marks
-    ├── FeeScreen.kt             # Fee status & challan downloads
-    ├── ProfileScreen.kt         # Detailed student information
-    ├── LoginScreen.kt           # Portal authentication
-    ├── AppLockScreen.kt         # Biometric security UI
-    └── theme/                   # Material 3 design system
+app/src/main/java/com/danycli/assignly
+├── data
+│   ├── StudentRepository.kt   the single source of truth
+│   ├── local                  session, encryption, settings, saved files
+│   ├── model                  plain data classes
+│   ├── portal                 reading and parsing the student portal
+│   └── remote                 app service, update check, user counter
+├── domain                     rules without Android, covered by unit tests
+├── notifications              background sync, reminders, channels
+└── ui                         one package per screen, plus common, theme and widget
 ```
 
----
+**Built with** Kotlin, coroutines and Flow, AndroidX ViewModel, WorkManager, Material Components, Gson and jsoup.
 
-## Registration Number Format
+## Build
 
+You need JDK 17 or newer and the Android SDK 35.
+
+```bash
+./gradlew :app:assembleDebug        # app for testing, installs beside the real one
+./gradlew :app:testDebugUnitTest    # unit tests
+./gradlew :app:lintDebug            # Android's own checks
 ```
-SP25-BCS-001
-│    │    └── Roll number (zero-padded)
-│    └────── Program code (e.g. BCS, BEE, BBA)
-└─────────── Session (SP = Spring, FA = Fall + 2-digit year)
+
+<details>
+<summary><b>Signed release build</b></summary>
+
+<br>
+
+Put a `keystore.properties` file in the project folder. Git ignores it, and so it should stay.
+
+```properties
+storeFile=/path/to/assignly-release.jks
+storePassword=...
+keyAlias=assignly
+keyPassword=...
 ```
 
-The app automatically normalises your input and handles the portal's complex session selection logic for you.
+Then run `./gradlew :app:assembleRelease`. Without the file, the release build stays unsigned.
+Every later version must be signed with the same key, or phones refuse the update. Keep a backup of it.
 
----
+</details>
 
----
+## Privacy
 
-# 🏅 Achievements
-
-<div align="center">
-
-| Award | Event | Year |
-|:------:|:------|:----:|
-| 🥇 **1st Prize** | **Tech Fusion** | **2026** |
-
-</div>
-
-> This recognition reflects the project's focus on solving real problems faced by COMSATS students through thoughtful design, modern Android development, and practical functionality.
-
+- Your password is encrypted with a key from the Android Keystore and is sent only to the university.
+- Timetable, marks and files stay on your phone. Backups to the cloud are switched off.
+- Once a day the app tells the developer's server that it is in use. It sends a code made from your registration
+  number, the app version and the install time, so that each student is counted once. Your name, number, password and
+  marks are never sent. The code is a pseudonym: someone who knows a registration number could work out its code.
 
 ## Disclaimer
 
-This is an **unofficial third-party client** for the COMSATS SIS portal. It is not affiliated with, endorsed by, or maintained by COMSATS University. Use it responsibly and in accordance with your institution's policies.
+Assignly is a student project. It is not made, endorsed or supported by COMSATS University Islamabad. For anything
+official, such as a deadline, a mark or a payment, the student portal has the last word.
 
----
-
-## Author
-
-Built by **danycli** — because academic life is hard enough without a bad website.
-
-*Made with frustration, caffeine, and Jetpack Compose.*
+> [!WARNING]
+> **The source code in this repository is not what the published release is built with.**
+> The code here is from version 2.5 and older. Assignly 2.6 is built from a separate, private code base, which
+> [How it works](#how-it-works) and [Build](#build) describe. Building the code here does not give you the released app.

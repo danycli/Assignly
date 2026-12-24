@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Assignly, your COMSATS portal in one place">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161929"/><stop offset="1" stop-color="#33306e"/></linearGradient>
+    <linearGradient id="skull" x1="0" x2="1"><stop offset="0" stop-color="#a9accf"/><stop offset="1" stop-color="#757791"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#ffbe2e"/><stop offset="1" stop-color="#b98018"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#6b5cf0" stop-opacity=".55"/><stop offset="1" stop-color="#6b5cf0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="380" rx="28" fill="url(#bg)"/>
+  <circle cx="265" cy="190" r="230" fill="url(#glow)"/>
+  <ellipse cx="265" cy="312" rx="118" ry="16" fill="#0c0e18" opacity=".7"/>
+  <path d="M187 215v45c0 50 156 50 156 0v-45z" fill="url(#skull)"/>
+  <path d="M110 182v17l246 40v-17z" fill="#a2a3b0"/>
+  <path d="M356 222v17l39-108v-18z" fill="#878998"/>
+  <path d="M202 90l193 23-39 109-246-40z" fill="#f1f2ff"/>
+  <path d="M265 138l122-25v7l-122 27z" fill="url(#gold)"/>
+  <ellipse cx="265" cy="146" rx="17" ry="9" fill="#b98018"/><ellipse cx="265" cy="140" rx="17" ry="9" fill="#ffbe2e"/>
+  <path d="M385 118l6 0-3 52-8 0zM380 168h10l7 38c-6 6-20 6-26 0z" fill="url(#gold)"/>
+  <g font-family="Montserrat, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="480" y="186" font-size="92" font-weight="700" fill="#f4f4ff">Assignly</text>
+    <text x="484" y="238" font-size="30" fill="#b9bbdb">Your COMSATS portal, in one place</text>
+    <rect x="484" y="268" width="148" height="42" rx="21" fill="#5f52e8"/><text x="558" y="296" font-size="20" font-weight="600" fill="#fff" text-anchor="middle">Version 2.6</text>
+  </g>
+</svg>
