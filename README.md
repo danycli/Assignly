@@ -24,11 +24,9 @@
 
 ## Features
 
-<table>
-<tr>
-<td width="68%" valign="top">
+<p align="center"><img src="docs/sign-in.png" alt="The sign-in page of Assignly" width="260"></p>
 
-| | |
+| Part | What it does |
 |---|---|
 | 🏠 **Home** | Your next classes, attendance and results at a glance |
 | 📅 **Timetable** | Every day of the week, saved for offline use |
@@ -40,11 +38,6 @@
 | 🔔 **Notifications** | One for each new mark, classes 5 minutes ahead, deadlines 24, 6 and 1 hour ahead |
 | 🔒 **App lock** | Fingerprint, face or PIN |
 | 🎨 **Themes** | System, light, dark, blue and orange, with a 3D look |
-
-</td>
-<td width="32%" align="center"><img src="docs/sign-in.png" alt="The sign-in page of Assignly" width="260"></td>
-</tr>
-</table>
 
 ## Install
 
