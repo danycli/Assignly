@@ -2053,6 +2053,8 @@ flowchart TB
   number, the app version and the install time, so that each student is counted once. Your name, number, password and
   marks are never sent. The code is a pseudonym: someone who knows a registration number could work out its code.
 
+More in the [privacy policy](PrivacyPolicy.md).
+
 ## Source code
 
 > [!WARNING]

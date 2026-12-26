@@ -1,47 +1,99 @@
 # Privacy Policy
 
-**Effective Date:** April 22, 2026
+**Assignly for Android, version 2.7**
+**Effective date:** December 27, 2026
 
-danycli built the Assignly app as a free utility application. This SERVICE is provided by danycli at no cost and is intended for use as is.
+Assignly for Android is a free app by danycli for students of COMSATS University Islamabad, Abbottabad Campus. It is a student project, not made, endorsed or supported by the university. This page says what the app keeps, what it sends, and to whom.
 
-This page informs users regarding our policies concerning the collection, use, and disclosure of Personal Information for anyone using this Service.
+Using a computer? Assignly for Windows has [its own privacy policy](https://github.com/danycli/AssignlyDesktop/blob/main/PrivacyPolicy.md). The earlier policy, for version 2.5 and older, is [still available here](https://github.com/danycli/Assignly/blob/52eaae8ff14e254a283d5845fd0c32bc7ca21af1/PrivacyPolicy.md).
 
-By using the Assignly app, you agree to the collection and use of information in accordance with this policy.
+## In short
 
-## Information Collection and Use
+- Your password is encrypted on your phone and is sent only to the university.
+- Your marks, attendance, fees and files are kept on your phone. The developer never receives them.
+- Once a day, when you open it, the app tells the developer's server that it is in use, with a code made from your registration number.
+- There are no ads and no tracking of what you do in the app.
 
-Assignly is a custom client designed to interface with the COMSATS University Abbottabad student portal (`sis.cuiatd.edu.pk`). To function properly, the app requires you to provide your university portal credentials (Registration Number and Password).
+## What is kept on your phone
 
-### How Your Data Is Handled
+| What | How |
+|---|---|
+| Your passwords for the university's sign-ins | Encrypted with a key from the Android Keystore, the phone's secure storage |
+| The key of your current session, your registration number, profile, photo, courses, timetable, attendance, marks, results, fees and assignments | In the app's private storage, which other apps cannot open. Assignly does not encrypt them itself. |
+| Registration numbers used on this phone | Up to 10, to suggest them on the sign-in page. You can turn this off in Settings, and remove each one on the sign-in page. |
+| Cookies of the university's portals | To keep you signed in there, and to remember that the portal's security check was passed |
+| Settings and the app's list of notifications | In the app's private storage |
+| Files you save | In the folder `Assignly Downloads` in your Downloads. On Android 9 and older they may be in the app's own folder instead. |
 
-* **Direct Connection:** The app communicates directly with the university's portal. Your credentials and academic data (assignments, deadlines, attendance insights, and profile information) are never routed through, collected by, or stored on any intermediate third-party servers.
+Backup of this data to the cloud is switched off.
 
-* **Secure Local Storage:** To keep you logged in and improve your experience, your credentials are saved locally on your device. This data is protected using Android's `EncryptedSharedPreferences`, which utilizes AES-256 encryption to ensure your password cannot be read by other applications.
+**App lock** uses your phone's own fingerprint, face, PIN or pattern. Android checks it and only tells Assignly whether it was right. Assignly never receives your fingerprint, face or PIN.
 
-* **Data Processing:** Any academic data displayed within the app is parsed directly from the portal's responses and kept in your device's temporary memory during your active session.
+**Notifications** can contain marks, courses and fees. Whether they can be read on the locked screen depends on your phone's settings.
 
-* **File Handling:** When you upload or download assignment files, the transfer occurs directly between your device's local storage and the university portal.
+## What is sent, and to whom
 
-## Log Data and Analytics
+### The university
 
-Assignly respects your privacy and does not include any third-party tracking, analytics, or background crash-reporting software. The application does not collect background log data, track your app usage habits, or monetize your activity.
+The app signs in, reads your data and hands in the files you choose directly with the university's servers, over HTTPS:
 
-## Cookies
+- `mobiapi7878.cuiatd.edu.pk`, the university's app service
+- `sis.cuiatd.edu.pk`, the student portal
+- `atd-vc.comsats.edu.pk` and `atd-student.comsats.edu.pk`, the portal for hybrid courses, only if you connect it
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. Assignly uses cookies strictly to pass security verifications (such as CAPTCHA challenges) and maintain your active session with the university portal. These cookies are stored securely within the app's network client and are completely cleared when you explicitly log out of the application.
+Nothing of this passes through a server of the developer.
+
+### Security checks on the portals
+
+The student portal is protected by Cloudflare, and the sign-in of the hybrid portal uses Google reCAPTCHA. As in any browser, these companies receive technical data such as your IP address when their check runs. Only you can answer such a check; Assignly never does it for you.
+
+Portal pages are opened with WebView, the browser that is part of Android. It has its own protection against dangerous websites, for which it may contact Google.
+
+### Counting users
+
+To know how many students use Assignly, the app contacts the developer's server (`assignly-analytics.vercel.app`) once a day, when you open it while signed in. It sends:
+
+- a code made from your registration number
+- that you use the Android app, and its version
+- when the app was first installed on this phone
+
+The server also stores the time of each contact. Your name, registration number, password, marks and files are **not** sent.
+
+The code is always the same for the same student, so that someone who installs Assignly again, or uses it on a phone and a computer, is counted once. It does not show your registration number, but it is not fully anonymous: someone who has the stored codes could find out whether a certain registration number is among them.
+
+The server runs on Vercel and its database on Supabase. Like every website, they receive your IP address when they are contacted. The app does not send it separately, and the developer's program does not store it in the database. There is currently no switch to turn the counting off, and no fixed time after which the entries are deleted.
+
+### Looking for updates
+
+About once a day, and whenever you tap "Check for updates", the app asks `assignly.site` whether there is a new version, and GitHub if that gives no answer. Turning off "App updates" in Settings stops the notifications and the check in the background, but the app still looks when you open it. The website runs on Vercel. It and GitHub receive your IP address, but nothing about you from the app.
+
+## Permissions
+
+| Permission | What it is for |
+|---|---|
+| Internet and network state | Reading your data, and noticing when you are offline |
+| Notifications | News and reminders, if you allow them |
+| Exact alarms, start after a restart, keep awake | Reminders and background updates that come on time |
+| Biometrics | The app lock, if you turn it on |
+
+Assignly does not ask for your location, contacts, camera, microphone or access to all your files. When you hand in work, it only gets the file you choose.
+
+## Deleting your data
+
+- **Signing out** removes your academic data, photo, notifications and session from the app. If you chose "Remember me", your registration number and encrypted password stay for the next sign-in. The suggested registration numbers and what the student portal's security check remembers about this phone also stay.
+- **Uninstalling** removes everything the app keeps in its private storage.
+- **Files in `Assignly Downloads`** stay until you delete them yourself. Files in the app's own folder are removed with the app.
+
+What the university stores about you is up to the university; its own policies apply.
 
 ## Security
 
-We value your trust in providing your credentials, which is why we enforce strict local encryption. All network requests made by the app are transmitted over secure HTTPS connections directly to the official portal. However, please note that no method of transmission over the internet or method of electronic storage is 100% secure, and absolute security cannot be guaranteed. We recommend protecting your device with a secure lock screen to maximize the safety of your encrypted data.
+Connections use HTTPS, and passwords are encrypted. Still, no app and no phone is completely safe. Protect your phone with a screen lock, and download Assignly only from [assignly.site](https://www.assignly.site) or the [releases on GitHub](https://github.com/danycli/Assignly/releases).
 
-## External Services
+## Changes
 
-This Service interfaces directly with the COMSATS University portal. While the app facilitates access to your academic data and assignment submissions, it is an independent tool and not officially affiliated with the university administration. We strongly advise you to review the Privacy Policy of the university itself, as we have no control over and assume no responsibility for the content, privacy policies, or practices of the official portal.
+If the app starts to handle data differently, this page is updated along with it, and the date at the top changes. Earlier versions can be seen in the history of this file.
 
-## Changes to This Privacy Policy
+## Contact
 
-We may update our Privacy Policy from time to time as new features are added to the app. You are advised to review this page periodically for any changes.
-
-## Contact Us
-
-If you have any questions, concerns, or suggestions about this Privacy Policy, please do not hesitate to reach out by opening an issue on the Assignly GitHub repository.
+Questions or concerns? [Open an issue](https://github.com/danycli/Assignly/issues). Issues are public, so please do not write your registration number, password or other personal data there.
